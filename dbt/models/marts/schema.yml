@@ -1,0 +1,61 @@
+version: 2
+
+models:
+  - name: fct_aqi_hourly
+    description: Every hourly AQI reading, with a quality flag.
+    columns:
+      - name: station_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments: {to: ref('stg_stations'), field: station_id}
+      - name: reading_at
+        data_tests: [not_null]
+      - name: aqi
+        data_tests: [not_null]
+      - name: quality
+        data_tests:
+          - accepted_values:
+              arguments: {values: ['ok', 'stuck', 'out_of_range']}
+
+  - name: dim_station
+    description: One row per monitoring station.
+    columns:
+      - name: station_id
+        data_tests: [unique, not_null]
+      - name: city
+        data_tests: [not_null]
+      - name: state
+        data_tests: [not_null]
+
+  - name: fct_station_daily
+    description: Daily average per station, from good readings only.
+    columns:
+      - name: station_id
+        data_tests: [not_null]
+      - name: category
+        data_tests: [not_null]
+
+  - name: mart_city_month
+    description: Monthly AQI per city.
+    columns:
+      - name: city
+        data_tests: [not_null]
+      - name: aqi_mean
+        data_tests: [not_null]
+
+  - name: mart_station_health
+    description: Which stations need attention.
+    columns:
+      - name: station_id
+        data_tests: [unique, not_null]
+      - name: status
+        data_tests:
+          - accepted_values:
+              arguments: {values: ['healthy', 'patchy', 'check sensor', 'silent']}
+
+  - name: mart_yearly_trend
+    description: Yearly AQI for all stations, and for the same stations every year.
+    columns:
+      - name: year
+        data_tests: [unique, not_null]
