@@ -1,0 +1,24 @@
+name: air_quality
+version: "1.0"
+config-version: 2
+profile: air_quality
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+target-path: "target"
+
+flags:
+  send_anonymous_usage_stats: false
+
+models:
+  air_quality:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table
+
+vars:
+  stuck_hours: 72        # the same value for this many hours means a frozen sensor
+  min_hours_per_day: 16  # CPCB needs 16 of 24 hours for a valid daily value
