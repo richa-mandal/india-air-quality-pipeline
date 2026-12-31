@@ -1,0 +1,7 @@
+category,min_aqi,max_aqi
+Good,0,50
+Satisfactory,51,100
+Moderate,101,200
+Poor,201,300
+Very Poor,301,400
+Severe,401,500
