@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: raw
+    description: The CPCB file exactly as downloaded.
+    tables:
+      - name: aqi_wide
+        description: One row per station and day, one column per hour.
+      - name: load_log
+        description: One line for every load.
