@@ -16,7 +16,7 @@ flowchart LR
 
 ## What the data shows
 
-**Part of India's AQI improvement comes from adding stations in cleaner places.** The average over all stations fell 22% from 2019 to 2026. For the 104 stations that reported in all eight years, it fell only 12%. The network tripled in that time, and the newer stations have a lower average (93, against 125 for the older ones in 2026).
+**Part of India's AQI improvement comes from adding stations in cleaner places.** The average over all stations fell 22% from 2019 to 2026 (January to November of each year, because 2026 has no December data yet). For the 104 stations that reported in all eight years, it fell only 12%. The network tripled in that time, and the newer stations have a lower average (93, against 125 for the older ones in 2026).
 
 ![AQI trend for all stations and for the same stations every year](results/trend.png)
 
