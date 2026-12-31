@@ -1,0 +1,4 @@
+data/
+.git/
+dbt/target/
+dbt/logs/
