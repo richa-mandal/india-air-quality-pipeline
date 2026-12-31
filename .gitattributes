@@ -1,0 +1,2 @@
+# Show SQL in the language bar on GitHub, not only Python
+*.sql linguist-detectable
