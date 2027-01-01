@@ -1,5 +1,6 @@
--- Warn, but do not stop, when the newest reading is more than 60 days old.
+-- Warn, but do not stop, when the station file is more than 200 days old.
+-- Its author updates it about twice a year; the daily bulletin fills the time between.
 {{ config(severity='warn') }}
 select max(reading_date) as newest
 from {{ ref('fct_aqi_hourly') }}
-having max(reading_date) < current_date - 60
+having max(reading_date) < current_date - 200
