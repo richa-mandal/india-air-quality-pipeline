@@ -33,33 +33,41 @@ jobs:
       - run: pip install -r requirements.txt
 
       - name: Get new bulletins
-        run: python -m pipeline.bulletin || test $? -eq 99
-
-      - name: Save them in the repository
-        id: save
-        if: always()                    # keep the days that arrived even if a later one failed
+        id: get
         run: |
-          git add bulletins
-          if git diff --cached --quiet; then
-            echo "new=no" >> "$GITHUB_OUTPUT"
-          else
+          if python -m pipeline.bulletin; then
             echo "new=yes" >> "$GITHUB_OUTPUT"
-            latest=$(basename "$(ls bulletins/*/*.csv | tail -1)" .csv)
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git commit --quiet -m "Add AQI bulletins up to $latest"
-            git push
+          else
+            test $? -eq 99              # 99 means "nothing new", anything else is a real error
           fi
 
-      # A scheduled run that finds nothing new ends here.
+      # A scheduled run that found nothing new skips the next three steps.
       - name: Rebuild and test the tables
-        if: steps.save.outputs.new == 'yes' || github.event_name != 'schedule'
+        if: steps.get.outputs.new == 'yes' || github.event_name != 'schedule'
         run: python -m pipeline.run --force
       - uses: actions/upload-pages-artifact@v5
-        if: steps.save.outputs.new == 'yes' || github.event_name != 'schedule'
+        if: steps.get.outputs.new == 'yes' || github.event_name != 'schedule'
         with:
           path: site
       - name: Publish the web page
         id: publish
-        if: steps.save.outputs.new == 'yes' || github.event_name != 'schedule'
+        if: steps.get.outputs.new == 'yes' || github.event_name != 'schedule'
         uses: actions/deploy-pages@v5
+
+      # This comes last on purpose: if a step above fails, the bulletin still counts as new in the next run.
+      - name: Save the new bulletins in the repository
+        run: |
+          git add bulletins
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit --quiet -m "Add AQI bulletins up to $(basename "$(ls bulletins/*/*.csv | tail -1)" .csv)"
+            git push
+          fi
+
+      - name: Raise the alarm if no bulletin came for more than 3 days
+        if: github.event.schedule == '37 2 * * *'         # once a day is enough
+        run: |
+          newest=$(basename "$(ls bulletins/*/*.csv | tail -1)" .csv)
+          echo "The newest bulletin is from $newest."
+          test ! "$newest" \< "$(TZ=Asia/Kolkata date -d '3 days ago' +%F)"
