@@ -59,3 +59,38 @@ models:
     columns:
       - name: year
         data_tests: [unique, not_null]
+
+  - name: dim_city
+    description: One row per city, with its state and its place on the map.
+    columns:
+      - name: city
+        data_tests: [unique, not_null]
+
+  - name: fct_city_daily
+    description: The official AQI of every city and day at 4 pm.
+    columns:
+      - name: city
+        data_tests:
+          - not_null
+          - relationships:
+              arguments: {to: ref('dim_city'), field: city}
+      - name: aqi
+        data_tests: [not_null]
+      - name: category
+        data_tests: [not_null]
+
+  - name: mart_city_latest
+    description: Every city in the newest bulletin. The web page shows this table.
+    columns:
+      - name: city
+        data_tests: [unique, not_null]
+      - name: latitude
+        data_tests:
+          - not_null:
+              config: {severity: warn}     # a new city needs a line in city_locations.csv
+
+  - name: mart_source_check
+    description: How well the two sources agree, month by month.
+    columns:
+      - name: month
+        data_tests: [unique, not_null]
