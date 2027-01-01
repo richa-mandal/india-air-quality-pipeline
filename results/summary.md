@@ -23,10 +23,10 @@
 
 | city | state | aqi | poor_days |
 |---|---|---|---|
-| Greater Noida | Uttar Pradesh | 209 | 199 |
-| Ghaziabad | Uttar Pradesh | 202 | 176 |
-| Gurugram | Haryana | 200 | 174 |
-| Ballabgarh | Haryana | 197 | 181 |
-| Noida | Uttar Pradesh | 195 | 153 |
+| Greater Noida | Uttar Pradesh | 196 | 175 |
+| Gurugram | Haryana | 195 | 164 |
+| Ghaziabad | Uttar Pradesh | 192 | 171 |
+| Delhi | Delhi | 187 | 139 |
+| Ballabgarh | Haryana | 186 | 150 |
 
 Data: CPCB, collected by github.com/Vonter/india-cpcb-aqi (ODbL)
