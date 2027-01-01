@@ -1,338 +1,338 @@
-city,latitude,longitude
-Agartala,23.82,91.27
-Agra,27.18,77.99
-Ahmedabad,23.04,72.56
-Ahmednagar,19.10,74.73
-Aizawl,23.72,92.72
-Ajmer,26.47,74.65
-Akola,20.72,77.00
-Alibaug,18.65,72.88
-Alwar,27.58,76.63
-Amaravati,16.52,80.52
-Ambala,30.38,76.78
-Ambernath,19.22,73.20
-Amravati,20.94,77.79
-Amritsar,31.62,74.88
-Anantapur,14.68,77.59
-Angul,20.83,85.10
-Ankleshwar,21.61,73.01
-Anpara,24.21,82.78
-Araria,26.15,87.45
-Ariyalur,11.14,79.08
-Arrah,25.56,84.66
-Asansol,23.65,87.03
-Aurangabad (Bihar),24.76,84.37
-Aurangabad (Maharashtra),19.86,75.32
-Baddi,30.94,76.80
-Badlapur,19.16,73.23
-Bagalkot,16.18,75.70
-Baghpat,28.96,77.28
-Bahadurgarh,28.67,76.93
-Balasore,21.51,86.89
-Ballabgarh,28.34,77.32
-Banka,24.88,86.92
-Banswara,23.56,74.44
-Baran,25.11,76.47
-Baraut,29.10,77.26
-Barbil,22.12,85.39
-Bareilly,28.37,79.42
-Baripada,21.94,86.73
-Barmer,25.75,71.39
-Barrackpore,22.76,88.36
-Bathinda,30.23,74.91
-Beed,18.99,75.75
-Begusarai,25.43,86.14
-Belapur,19.02,73.04
-Belgaum,15.85,74.50
-Bengaluru,12.94,77.58
-Bettiah,26.80,84.52
-Bhagalpur,25.26,87.00
-Bharatpur,27.22,77.51
-Bhavnagar,21.76,72.14
-Bhilai,21.21,81.36
-Bhilwara,25.34,74.62
-Bhiwadi,28.20,76.85
-Bhiwandi,19.31,73.06
-Bhiwani,28.81,76.14
-Bhopal,23.24,77.40
-Bhubaneswar,20.29,85.83
-Bidar,17.91,77.52
-Bihar Sharif,25.20,85.51
-Bikaner,28.02,73.29
-Bilaspur,22.09,82.14
-Bileipada,22.06,85.47
-Boisar,19.80,72.76
-Brajrajnagar,21.80,83.84
-Bulandshahr,28.41,77.85
-Bundi,25.44,75.64
-Buxar,25.57,83.97
-Byasanagar,20.94,86.12
-Byrnihat (Assam),26.07,91.87
-Byrnihat (Meghalaya),26.08,91.88
-Chamarajanagar,11.55,76.56
-Chandigarh,30.74,76.77
-Chandrapur,19.97,79.27
-Charkhi Dadri,28.59,76.27
-Chengalpattu,12.69,79.98
-Chennai,13.08,80.25
-Chhal,22.12,83.14
-Chhapra,25.78,84.74
-Chikkaballapur,13.43,77.73
-Chikkamagaluru,13.33,75.80
-Chittoor,13.20,79.10
-Chittorgarh,24.89,74.62
-Churu,28.30,74.96
-Coimbatore,10.94,76.98
-Cuddalore,11.75,79.77
-Cuttack,20.49,85.85
-Damoh,23.82,79.45
-Darbhanga,26.11,85.90
-Dausa,26.90,76.33
-Davanagere,14.47,75.92
-Deeg,27.47,77.30
-Dehradun,30.27,78.04
-Delhi,28.63,77.16
-Dewas,22.97,76.06
-Dhanbad,23.80,86.43
-Dharuhera,28.21,76.80
-Dharwad,15.46,75.01
-Dholpur,26.70,77.90
-Dhule,20.92,74.78
-Dindigul,10.37,77.98
-Dombivli,19.23,73.08
-Dungarpur,23.84,73.71
-Durgapur,23.54,87.32
-Eloor,10.07,76.30
-Eluru,16.71,81.09
-Ernakulam,9.98,76.28
-Faridabad,28.40,77.31
-Fatehabad,29.50,75.47
-Fatehpur Sikri,27.09,77.66
-Firozabad,27.16,78.39
-Gadag,15.43,75.63
-Gajraula,28.83,78.25
-Gandhinagar,23.21,72.67
-Gangtok,27.34,88.61
-Gaya,24.78,84.99
-Ghaziabad,28.70,77.40
-Gopalganj,26.47,84.45
-Gorakhpur,26.73,83.43
-Greater Noida,28.45,77.54
-Gummidipoondi,13.41,80.11
-Guntur,16.32,80.41
-Gurugram,28.43,77.10
-Guwahati,26.17,91.70
-Gwalior,26.22,78.19
-Hajipur,25.70,85.25
-Haldia,22.06,88.11
-Hanumangarh,29.61,74.28
-Hapur,28.73,77.75
-Hassan,13.00,76.10
-Haveri,14.79,75.39
-Hingoli,19.71,77.15
-Hisar,29.14,75.74
-Hosur,12.74,77.83
-Howrah,22.59,88.32
-Hubballi,15.37,75.12
-Hyderabad,17.46,78.41
-Imphal,24.82,93.94
-Indore,22.66,75.79
-Jabalpur,23.17,79.94
-Jaipur,26.89,75.79
-Jaisalmer,26.91,70.91
-Jalandhar,31.32,75.58
-Jalgaon,21.00,75.57
-Jalna,19.85,75.91
-Jalore,25.34,72.63
-Jamui,24.93,86.23
-Jehanabad,25.20,84.99
-Jhalawar,24.59,76.17
-Jhansi,25.45,78.60
-Jhunjhunu,28.11,75.39
-Jind,29.31,76.34
-Jodhpur,26.28,73.04
-Jorapokhar,23.71,86.41
-Kadapa,14.47,78.82
-Kaithal,29.80,76.42
-Kakinada,16.96,82.23
-Kalaburagi,17.34,76.85
-Kalyan,19.22,73.04
-Kanchipuram,12.83,79.70
-Kannur,11.88,75.37
-Kanpur,26.47,80.30
-Karauli,26.51,77.03
-Karnal,29.70,77.00
-Karur,10.96,78.08
-Karwar,14.82,74.14
-Kashipur,29.21,78.96
-Katihar,25.56,87.55
-Katni,23.50,80.23
-Keonjhar,21.64,85.60
-Khairthal,27.80,76.64
-Khanna,30.74,76.21
-Khora,28.61,77.34
-Khurja,28.23,77.87
-Kishanganj,26.09,87.94
-Kiul,25.15,86.09
-Kochi,9.97,76.28
-Kohima,25.66,94.10
-Kolar,13.13,78.16
-Kolhapur,16.70,74.25
-Kolkata,22.55,88.37
-Kollam,8.89,76.61
-Koppal,15.35,76.18
-Korba,22.37,82.75
-Kota,25.17,75.85
-Kotputli,27.70,76.21
-Kozhikode,11.25,75.78
-Kunjemura,22.13,83.48
-Kurnool,15.83,78.03
-Kurukshetra,29.97,76.88
-Latur,18.40,76.57
-Leh,34.16,77.58
-Lucknow,26.85,80.95
-Ludhiana,30.90,75.81
-Machilipatnam,16.19,81.13
-Madhubani,26.34,86.07
-Madikeri,12.42,75.74
-Madurai,9.93,78.12
-Mahad,18.10,73.48
-Maihar,24.26,80.72
-Malegaon,20.56,74.53
-Mandi Gobindgarh,30.65,76.33
-Mandideep,23.11,77.51
-Mandikhera,27.90,76.99
-Manesar,28.36,76.94
-Mangalore,12.91,74.86
-Manguraha,27.31,84.53
-Mathura,27.41,77.55
-Meerut,28.98,77.71
-Mehsana,23.59,72.37
-Milupara,22.19,83.52
-Mira-Bhayandar,19.31,72.85
-Modinagar,28.80,77.54
-Moradabad,28.84,78.74
-Motihari,26.63,84.90
-Mumbai,19.08,72.86
-Munger,25.38,86.47
-Muzaffarnagar,29.47,77.69
-Muzaffarpur,26.13,85.38
-Mysuru,12.21,76.37
-Nagaon,26.35,92.68
-Nagapattinam,10.77,79.84
-Nagaur,27.21,73.73
-Nagpur,21.14,79.06
-Naharlagun,27.10,93.68
-Nalbari,26.45,91.44
-Namakkal,11.22,78.17
-Nanded,19.17,77.30
-Nandesari,22.41,73.10
-Narnaul,28.06,76.11
-Nashik,20.00,73.79
-Navi Mumbai,19.06,73.03
-Nayagarh,21.85,85.42
-Neemrana,27.98,76.40
-Nellore,14.44,79.97
-Noida,28.55,77.38
-Ongole,15.50,80.05
-Ooty,11.41,76.70
-Pali,25.77,73.34
-Palwal,28.15,77.33
-Pampore,34.03,75.01
-Panchgaon,28.32,76.91
-Panchkula,30.71,76.85
-Panipat,29.43,76.97
-Paradeep,20.26,86.67
-Parbhani,19.27,76.76
-Pathardih,23.66,86.43
-Patiala,30.35,76.37
-Patna,25.60,85.12
-Perundurai,11.26,77.55
-Pimpri-Chinchwad,18.62,73.78
-Pithampur,22.62,75.68
-Pratapgarh,24.04,74.78
-Prayagraj,25.46,81.87
-Puducherry,11.93,79.80
-Pudukottai,10.38,78.82
-Pune,18.51,73.86
-Purnia,25.37,87.12
-Raebareli,26.21,81.24
-Raichur,16.21,77.36
-Raipur,21.27,81.64
-Rairangpur,22.27,86.17
-Rajamahendravaram,16.99,81.74
-Rajgir,25.03,85.42
-Rajkot,22.25,70.78
-Rajsamand,25.04,73.88
-Ramanagara,12.73,77.30
-Ramanathapuram,9.37,78.83
-Ramgarh,25.33,83.61
-Ranipet,12.93,79.33
-Ratlam,23.33,75.05
-Rishikesh,30.08,78.29
-Rohtak,28.52,76.37
-Rourkela,22.22,84.85
-Rupnagar,31.03,76.56
-Sagar,23.85,78.78
-Saharsa,25.89,86.59
-Salem,11.66,78.15
-Samastipur,25.86,85.78
-Sangli,16.50,74.36
-Sasaram,24.95,84.00
-Satara,17.70,74.00
-Satna,24.58,80.85
-Sawai Madhopur,26.03,76.36
-Shamli,29.46,77.34
-Sheohar,26.51,85.30
-Shillong,25.57,91.88
-Shivamogga,13.94,75.56
-Sikar,27.61,75.15
-Silchar,24.83,92.80
-Siliguri,26.69,88.42
-Singrauli,24.11,82.65
-Sirohi,24.89,72.86
-Sirsa,29.54,75.02
-Sitamarhi,26.57,85.52
-Sivasagar,26.99,94.64
-Siwan,26.23,84.36
-Solapur,17.65,75.91
-Sonipat,29.03,77.06
-Sri Ganganagar,29.93,73.86
-Sri Vijaya Puram,11.67,92.74
-Srikakulam,18.29,83.90
-Srinagar,34.06,74.96
-Suakati,21.60,85.54
-Supaul,26.14,86.63
-Surat,21.22,72.83
-Talcher,20.94,85.17
-Tensa,21.88,85.19
-Thane,19.25,72.96
-Thanjavur,10.79,79.14
-Thiruvananthapuram,8.54,76.92
-Thoothukudi,8.82,78.10
-Thrissur,10.53,76.22
-Tiruchirappalli,10.79,78.70
-Tirumala,13.67,79.35
-Tirunelveli,8.73,77.70
-Tirupati,13.62,79.41
-Tirupur,11.11,77.34
-Tonk,26.16,75.78
-Tumakuru,13.38,77.10
-Tumidih,22.07,83.34
-Udaipur,24.59,73.63
-Udupi,13.34,74.75
-Ujjain,23.16,75.80
-Ulhasnagar,19.23,73.16
-Vadodara,22.32,73.22
-Vapi,20.36,72.92
-Varanasi,25.31,82.97
-Vatva,22.97,72.64
-Vellore,12.92,79.13
-Vijayapura,16.83,75.71
-Vijayawada,16.53,80.62
-Virar,19.40,72.83
-Virudhunagar,9.58,77.96
-Visakhapatnam,17.72,83.30
-Vrindavan,27.57,77.64
-Yadgir,16.76,77.14
-Yamuna Nagar,30.15,77.29
+city,state,latitude,longitude
+Agartala,Tripura,23.82,91.27
+Agra,Uttar Pradesh,27.18,77.99
+Ahmedabad,Gujarat,23.04,72.56
+Ahmednagar,Maharashtra,19.10,74.73
+Aizawl,Mizoram,23.72,92.72
+Ajmer,Rajasthan,26.47,74.65
+Akola,Maharashtra,20.72,77.00
+Alibaug,Maharashtra,18.65,72.88
+Alwar,Rajasthan,27.58,76.63
+Amaravati,Andhra Pradesh,16.52,80.52
+Ambala,Haryana,30.38,76.78
+Ambernath,Maharashtra,19.22,73.20
+Amravati,Maharashtra,20.94,77.79
+Amritsar,Punjab,31.62,74.88
+Anantapur,Andhra Pradesh,14.68,77.59
+Angul,Odisha,20.83,85.10
+Ankleshwar,Gujarat,21.61,73.01
+Anpara,Uttar Pradesh,24.21,82.78
+Araria,Bihar,26.15,87.45
+Ariyalur,Tamil Nadu,11.14,79.08
+Arrah,Bihar,25.56,84.66
+Asansol,West Bengal,23.65,87.03
+Aurangabad (Bihar),Bihar,24.76,84.37
+Aurangabad (Maharashtra),Maharashtra,19.86,75.32
+Baddi,Himachal Pradesh,30.94,76.80
+Badlapur,Maharashtra,19.16,73.23
+Bagalkot,Karnataka,16.18,75.70
+Baghpat,Uttar Pradesh,28.96,77.28
+Bahadurgarh,Haryana,28.67,76.93
+Balasore,Odisha,21.51,86.89
+Ballabgarh,Haryana,28.34,77.32
+Banka,Bihar,24.88,86.92
+Banswara,Rajasthan,23.56,74.44
+Baran,Rajasthan,25.11,76.47
+Baraut,Uttar Pradesh,29.10,77.26
+Barbil,Odisha,22.12,85.39
+Bareilly,Uttar Pradesh,28.37,79.42
+Baripada,Odisha,21.94,86.73
+Barmer,Rajasthan,25.75,71.39
+Barrackpore,West Bengal,22.76,88.36
+Bathinda,Punjab,30.23,74.91
+Beed,Maharashtra,18.99,75.75
+Begusarai,Bihar,25.43,86.14
+Belapur,Maharashtra,19.02,73.04
+Belgaum,Karnataka,15.85,74.50
+Bengaluru,Karnataka,12.94,77.58
+Bettiah,Bihar,26.80,84.52
+Bhagalpur,Bihar,25.26,87.00
+Bharatpur,Rajasthan,27.22,77.51
+Bhavnagar,Gujarat,21.76,72.14
+Bhilai,Chhattisgarh,21.21,81.36
+Bhilwara,Rajasthan,25.34,74.62
+Bhiwadi,Rajasthan,28.20,76.85
+Bhiwandi,Maharashtra,19.31,73.06
+Bhiwani,Haryana,28.81,76.14
+Bhopal,Madhya Pradesh,23.24,77.40
+Bhubaneswar,Odisha,20.29,85.83
+Bidar,Karnataka,17.91,77.52
+Bihar Sharif,Bihar,25.20,85.51
+Bikaner,Rajasthan,28.02,73.29
+Bilaspur,Chhattisgarh,22.09,82.14
+Bileipada,Odisha,22.06,85.47
+Boisar,Maharashtra,19.80,72.76
+Brajrajnagar,Odisha,21.80,83.84
+Bulandshahr,Uttar Pradesh,28.41,77.85
+Bundi,Rajasthan,25.44,75.64
+Buxar,Bihar,25.57,83.97
+Byasanagar,Odisha,20.94,86.12
+Byrnihat (Assam),Assam,26.07,91.87
+Byrnihat (Meghalaya),Meghalaya,26.08,91.88
+Chamarajanagar,Karnataka,11.55,76.56
+Chandigarh,Chandigarh,30.74,76.77
+Chandrapur,Maharashtra,19.97,79.27
+Charkhi Dadri,Haryana,28.59,76.27
+Chengalpattu,Tamil Nadu,12.69,79.98
+Chennai,Tamil Nadu,13.08,80.25
+Chhal,Chhattisgarh,22.12,83.14
+Chhapra,Bihar,25.78,84.74
+Chikkaballapur,Karnataka,13.43,77.73
+Chikkamagaluru,Karnataka,13.33,75.80
+Chittoor,Andhra Pradesh,13.20,79.10
+Chittorgarh,Rajasthan,24.89,74.62
+Churu,Rajasthan,28.30,74.96
+Coimbatore,Tamil Nadu,10.94,76.98
+Cuddalore,Tamil Nadu,11.75,79.77
+Cuttack,Odisha,20.49,85.85
+Damoh,Madhya Pradesh,23.82,79.45
+Darbhanga,Bihar,26.11,85.90
+Dausa,Rajasthan,26.90,76.33
+Davanagere,Karnataka,14.47,75.92
+Deeg,Rajasthan,27.47,77.30
+Dehradun,Uttarakhand,30.27,78.04
+Delhi,Delhi,28.63,77.16
+Dewas,Madhya Pradesh,22.97,76.06
+Dhanbad,Jharkhand,23.80,86.43
+Dharuhera,Haryana,28.21,76.80
+Dharwad,Karnataka,15.46,75.01
+Dholpur,Rajasthan,26.70,77.90
+Dhule,Maharashtra,20.92,74.78
+Dindigul,Tamil Nadu,10.37,77.98
+Dombivli,Maharashtra,19.23,73.08
+Dungarpur,Rajasthan,23.84,73.71
+Durgapur,West Bengal,23.54,87.32
+Eloor,Kerala,10.07,76.30
+Eluru,Andhra Pradesh,16.71,81.09
+Ernakulam,Kerala,9.98,76.28
+Faridabad,Haryana,28.40,77.31
+Fatehabad,Haryana,29.50,75.47
+Fatehpur Sikri,Uttar Pradesh,27.09,77.66
+Firozabad,Uttar Pradesh,27.16,78.39
+Gadag,Karnataka,15.43,75.63
+Gajraula,Uttar Pradesh,28.83,78.25
+Gandhinagar,Gujarat,23.21,72.67
+Gangtok,Sikkim,27.34,88.61
+Gaya,Bihar,24.78,84.99
+Ghaziabad,Uttar Pradesh,28.70,77.40
+Gopalganj,Bihar,26.47,84.45
+Gorakhpur,Uttar Pradesh,26.73,83.43
+Greater Noida,Uttar Pradesh,28.45,77.54
+Gummidipoondi,Tamil Nadu,13.41,80.11
+Guntur,Andhra Pradesh,16.32,80.41
+Gurugram,Haryana,28.43,77.10
+Guwahati,Assam,26.17,91.70
+Gwalior,Madhya Pradesh,26.22,78.19
+Hajipur,Bihar,25.70,85.25
+Haldia,West Bengal,22.06,88.11
+Hanumangarh,Rajasthan,29.61,74.28
+Hapur,Uttar Pradesh,28.73,77.75
+Hassan,Karnataka,13.00,76.10
+Haveri,Karnataka,14.79,75.39
+Hingoli,Maharashtra,19.71,77.15
+Hisar,Haryana,29.14,75.74
+Hosur,Tamil Nadu,12.74,77.83
+Howrah,West Bengal,22.59,88.32
+Hubballi,Karnataka,15.37,75.12
+Hyderabad,Telangana,17.46,78.41
+Imphal,Manipur,24.82,93.94
+Indore,Madhya Pradesh,22.66,75.79
+Jabalpur,Madhya Pradesh,23.17,79.94
+Jaipur,Rajasthan,26.89,75.79
+Jaisalmer,Rajasthan,26.91,70.91
+Jalandhar,Punjab,31.32,75.58
+Jalgaon,Maharashtra,21.00,75.57
+Jalna,Maharashtra,19.85,75.91
+Jalore,Rajasthan,25.34,72.63
+Jamui,Bihar,24.93,86.23
+Jehanabad,Bihar,25.20,84.99
+Jhalawar,Rajasthan,24.59,76.17
+Jhansi,Uttar Pradesh,25.45,78.60
+Jhunjhunu,Rajasthan,28.11,75.39
+Jind,Haryana,29.31,76.34
+Jodhpur,Rajasthan,26.28,73.04
+Jorapokhar,Jharkhand,23.71,86.41
+Kadapa,Andhra Pradesh,14.47,78.82
+Kaithal,Haryana,29.80,76.42
+Kakinada,Andhra Pradesh,16.96,82.23
+Kalaburagi,Karnataka,17.34,76.85
+Kalyan,Maharashtra,19.22,73.04
+Kanchipuram,Tamil Nadu,12.83,79.70
+Kannur,Kerala,11.88,75.37
+Kanpur,Uttar Pradesh,26.47,80.30
+Karauli,Rajasthan,26.51,77.03
+Karnal,Haryana,29.70,77.00
+Karur,Tamil Nadu,10.96,78.08
+Karwar,Karnataka,14.82,74.14
+Kashipur,Uttarakhand,29.21,78.96
+Katihar,Bihar,25.56,87.55
+Katni,Madhya Pradesh,23.50,80.23
+Keonjhar,Odisha,21.64,85.60
+Khairthal,Rajasthan,27.80,76.64
+Khanna,Punjab,30.74,76.21
+Khora,Uttar Pradesh,28.61,77.34
+Khurja,Uttar Pradesh,28.23,77.87
+Kishanganj,Bihar,26.09,87.94
+Kiul,Bihar,25.15,86.09
+Kochi,Kerala,9.97,76.28
+Kohima,Nagaland,25.66,94.10
+Kolar,Karnataka,13.13,78.16
+Kolhapur,Maharashtra,16.70,74.25
+Kolkata,West Bengal,22.55,88.37
+Kollam,Kerala,8.89,76.61
+Koppal,Karnataka,15.35,76.18
+Korba,Chhattisgarh,22.37,82.75
+Kota,Rajasthan,25.17,75.85
+Kotputli,Rajasthan,27.70,76.21
+Kozhikode,Kerala,11.25,75.78
+Kunjemura,Chhattisgarh,22.13,83.48
+Kurnool,Andhra Pradesh,15.83,78.03
+Kurukshetra,Haryana,29.97,76.88
+Latur,Maharashtra,18.40,76.57
+Leh,Ladakh,34.16,77.58
+Lucknow,Uttar Pradesh,26.85,80.95
+Ludhiana,Punjab,30.90,75.81
+Machilipatnam,Andhra Pradesh,16.19,81.13
+Madhubani,Bihar,26.34,86.07
+Madikeri,Karnataka,12.42,75.74
+Madurai,Tamil Nadu,9.93,78.12
+Mahad,Maharashtra,18.10,73.48
+Maihar,Madhya Pradesh,24.26,80.72
+Malegaon,Maharashtra,20.56,74.53
+Mandi Gobindgarh,Punjab,30.65,76.33
+Mandideep,Madhya Pradesh,23.11,77.51
+Mandikhera,Haryana,27.90,76.99
+Manesar,Haryana,28.36,76.94
+Mangalore,Karnataka,12.91,74.86
+Manguraha,Bihar,27.31,84.53
+Mathura,Uttar Pradesh,27.41,77.55
+Meerut,Uttar Pradesh,28.98,77.71
+Mehsana,Gujarat,23.59,72.37
+Milupara,Chhattisgarh,22.19,83.52
+Mira-Bhayandar,Maharashtra,19.31,72.85
+Modinagar,Uttar Pradesh,28.80,77.54
+Moradabad,Uttar Pradesh,28.84,78.74
+Motihari,Bihar,26.63,84.90
+Mumbai,Maharashtra,19.08,72.86
+Munger,Bihar,25.38,86.47
+Muzaffarnagar,Uttar Pradesh,29.47,77.69
+Muzaffarpur,Bihar,26.13,85.38
+Mysuru,Karnataka,12.21,76.37
+Nagaon,Assam,26.35,92.68
+Nagapattinam,Tamil Nadu,10.77,79.84
+Nagaur,Rajasthan,27.21,73.73
+Nagpur,Maharashtra,21.14,79.06
+Naharlagun,Arunachal Pradesh,27.10,93.68
+Nalbari,Assam,26.45,91.44
+Namakkal,Tamil Nadu,11.22,78.17
+Nanded,Maharashtra,19.17,77.30
+Nandesari,Gujarat,22.41,73.10
+Narnaul,Haryana,28.06,76.11
+Nashik,Maharashtra,20.00,73.79
+Navi Mumbai,Maharashtra,19.06,73.03
+Nayagarh,Odisha,21.85,85.42
+Neemrana,Rajasthan,27.98,76.40
+Nellore,Andhra Pradesh,14.44,79.97
+Noida,Uttar Pradesh,28.55,77.38
+Ongole,Andhra Pradesh,15.50,80.05
+Ooty,Tamil Nadu,11.41,76.70
+Pali,Rajasthan,25.77,73.34
+Palwal,Haryana,28.15,77.33
+Pampore,Jammu and Kashmir,34.03,75.01
+Panchgaon,Haryana,28.32,76.91
+Panchkula,Haryana,30.71,76.85
+Panipat,Haryana,29.43,76.97
+Paradeep,Odisha,20.26,86.67
+Parbhani,Maharashtra,19.27,76.76
+Pathardih,Jharkhand,23.66,86.43
+Patiala,Punjab,30.35,76.37
+Patna,Bihar,25.60,85.12
+Perundurai,Tamil Nadu,11.26,77.55
+Pimpri-Chinchwad,Maharashtra,18.62,73.78
+Pithampur,Madhya Pradesh,22.62,75.68
+Pratapgarh,Rajasthan,24.04,74.78
+Prayagraj,Uttar Pradesh,25.46,81.87
+Puducherry,Puducherry,11.93,79.80
+Pudukottai,Tamil Nadu,10.38,78.82
+Pune,Maharashtra,18.51,73.86
+Purnia,Bihar,25.37,87.12
+Raebareli,Uttar Pradesh,26.21,81.24
+Raichur,Karnataka,16.21,77.36
+Raipur,Chhattisgarh,21.27,81.64
+Rairangpur,Odisha,22.27,86.17
+Rajamahendravaram,Andhra Pradesh,16.99,81.74
+Rajgir,Bihar,25.03,85.42
+Rajkot,Gujarat,22.25,70.78
+Rajsamand,Rajasthan,25.04,73.88
+Ramanagara,Karnataka,12.73,77.30
+Ramanathapuram,Tamil Nadu,9.37,78.83
+Ramgarh,Bihar,25.33,83.61
+Ranipet,Tamil Nadu,12.93,79.33
+Ratlam,Madhya Pradesh,23.33,75.05
+Rishikesh,Uttarakhand,30.08,78.29
+Rohtak,Haryana,28.52,76.37
+Rourkela,Odisha,22.22,84.85
+Rupnagar,Punjab,31.03,76.56
+Sagar,Madhya Pradesh,23.85,78.78
+Saharsa,Bihar,25.89,86.59
+Salem,Tamil Nadu,11.66,78.15
+Samastipur,Bihar,25.86,85.78
+Sangli,Maharashtra,16.50,74.36
+Sasaram,Bihar,24.95,84.00
+Satara,Maharashtra,17.70,74.00
+Satna,Madhya Pradesh,24.58,80.85
+Sawai Madhopur,Rajasthan,26.03,76.36
+Shamli,Uttar Pradesh,29.46,77.34
+Sheohar,Bihar,26.51,85.30
+Shillong,Meghalaya,25.57,91.88
+Shivamogga,Karnataka,13.94,75.56
+Sikar,Rajasthan,27.61,75.15
+Silchar,Assam,24.83,92.80
+Siliguri,West Bengal,26.69,88.42
+Singrauli,Madhya Pradesh,24.11,82.65
+Sirohi,Rajasthan,24.89,72.86
+Sirsa,Haryana,29.54,75.02
+Sitamarhi,Bihar,26.57,85.52
+Sivasagar,Assam,26.99,94.64
+Siwan,Bihar,26.23,84.36
+Solapur,Maharashtra,17.65,75.91
+Sonipat,Haryana,29.03,77.06
+Sri Ganganagar,Rajasthan,29.93,73.86
+Sri Vijaya Puram,Andaman and Nicobar,11.67,92.74
+Srikakulam,Andhra Pradesh,18.29,83.90
+Srinagar,Jammu and Kashmir,34.06,74.96
+Suakati,Odisha,21.60,85.54
+Supaul,Bihar,26.14,86.63
+Surat,Gujarat,21.22,72.83
+Talcher,Odisha,20.94,85.17
+Tensa,Odisha,21.88,85.19
+Thane,Maharashtra,19.25,72.96
+Thanjavur,Tamil Nadu,10.79,79.14
+Thiruvananthapuram,Kerala,8.54,76.92
+Thoothukudi,Tamil Nadu,8.82,78.10
+Thrissur,Kerala,10.53,76.22
+Tiruchirappalli,Tamil Nadu,10.79,78.70
+Tirumala,Andhra Pradesh,13.67,79.35
+Tirunelveli,Tamil Nadu,8.73,77.70
+Tirupati,Andhra Pradesh,13.62,79.41
+Tirupur,Tamil Nadu,11.11,77.34
+Tonk,Rajasthan,26.16,75.78
+Tumakuru,Karnataka,13.38,77.10
+Tumidih,Chhattisgarh,22.07,83.34
+Udaipur,Rajasthan,24.59,73.63
+Udupi,Karnataka,13.34,74.75
+Ujjain,Madhya Pradesh,23.16,75.80
+Ulhasnagar,Maharashtra,19.23,73.16
+Vadodara,Gujarat,22.32,73.22
+Vapi,Gujarat,20.36,72.92
+Varanasi,Uttar Pradesh,25.31,82.97
+Vasai-Virar,Maharashtra,19.40,72.83
+Vatva,Gujarat,22.97,72.64
+Vellore,Tamil Nadu,12.92,79.13
+Vijayapura,Karnataka,16.83,75.71
+Vijayawada,Andhra Pradesh,16.53,80.62
+Virudhunagar,Tamil Nadu,9.58,77.96
+Visakhapatnam,Andhra Pradesh,17.72,83.30
+Vrindavan,Uttar Pradesh,27.57,77.64
+Yadgir,Karnataka,16.76,77.14
+Yamuna Nagar,Haryana,30.15,77.29
