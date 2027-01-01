@@ -92,6 +92,7 @@ main { max-width: 76.5rem; margin: 0 auto; padding: 0 1.25rem; }
 section { padding: 3.2rem 0 0; }
 .chart { margin: 0.9rem 0 2.4rem; }
 .chart svg { display: block; width: 100%; }
+.chart p { color: var(--smoke); }
 .chart text { font-size: 14px; fill: var(--smoke); }
 .chart text.name { fill: var(--ink); font-weight: 600; font-size: 15px; }
 .chart .grid { stroke: var(--line); stroke-width: 1; }

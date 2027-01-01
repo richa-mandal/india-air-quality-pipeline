@@ -111,7 +111,7 @@ function drawDaily() {
   const first = aqi.length - fits;
   const highest = Math.max(120, ...aqi.slice(first)) * 1.06;
   const f = frame(element, 240, highest, [0, 50, 100, 200, 300, 400, 500]);
-  const step = (f.right - f.left) / fits;
+  const step = Math.min((f.right - f.left) / fits, 12);      // a new city has only a few days
   const dayOf = i => new Date(Date.parse(start) + (first + i) * 864e5);
   let marks = "", months = "";
   for (let i = 0; i < fits; i++) {
@@ -122,6 +122,7 @@ function drawDaily() {
       months += `<text x="${x}" y="${f.bottom + 19}">${date(day, { month: "short" })}${day.getUTCMonth() === 0 ? ` ${day.getUTCFullYear()}` : ""}</text>`;
     }
   }
+  months ||= `<text x="${f.left}" y="${f.bottom + 19}">From ${longDate(dayOf(0))}</text>`;
   element.innerHTML = `<svg viewBox="0 0 ${f.width} 240" role="img" aria-label="Air quality index of ${safe(history.name)} on each of the last ${fits} days">${f.grid}${marks}${months}</svg>`;
   followPointer(element, f.left, step, fits, i => {
     const value = aqi[first + i], day = date(dayOf(i), { weekday: "short", day: "numeric", month: "short", year: "numeric" });
@@ -131,6 +132,11 @@ function drawDaily() {
 
 function drawMonthly() {
   const element = byId("monthly"), { start, aqi } = history.monthly;
+  if (aqi.length < 2) {
+    element.innerHTML = `<p>${safe(history.name)} is new in the bulletin. The line starts after two finished months.</p>`;
+    element.onpointermove = null;
+    return;
+  }
   const highest = Math.max(120, ...aqi) * 1.08;
   const f = frame(element, 220, highest, [0, 50, 100, 200, 300, 400, 500]);
   const step = (f.right - f.left) / Math.max(aqi.length - 1, 1);
@@ -211,7 +217,7 @@ async function start() {
   data = await fetch("data/latest.json", { cache: "no-cache" }).then(response => response.json());
   const { facts } = data, daysOld = (Date.now() - Date.parse(data.day)) / 864e5;
   byId("lead").textContent = `The official air quality index (AQI) of ${data.cities.length} cities on ${longDate(data.day)}. `
-    + (daysOld > 4 ? "The Central Pollution Control Board has not published a newer bulletin yet." : "This page updates itself every evening.");
+    + (daysOld > 4 ? "No newer bulletin has arrived yet." : "This page updates itself every evening.");
 
   const when = new Date(data.updated).toLocaleString("en-GB", { timeZone: "Asia/Kolkata", day: "numeric", month: "long", year: "numeric", hour: "numeric", minute: "2-digit", hour12: true });
   byId("last-run").textContent = `Last run: ${when}, India time. ${facts.tests.passed} of ${facts.tests.run} data tests passed.`;
