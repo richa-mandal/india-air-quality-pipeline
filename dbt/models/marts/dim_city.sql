@@ -1,4 +1,5 @@
 -- One row per city: its state, and where to draw it on the map.
+-- New cities appear in the bulletin first, so their state comes from city_locations.csv.
 
 with names as (
 
@@ -18,7 +19,7 @@ states as (
 
 select
     city,
-    states.state,
+    coalesce(states.state, place.state) as state,
     coalesce(states.stations, 0) as stations,
     place.latitude,
     place.longitude
