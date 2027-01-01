@@ -57,11 +57,10 @@ def city_chart(months):
         part = months[months.city == city]
         if part.empty:
             continue
-        axis.plot(part.month, part.aqi_mean, color=color, linewidth=1.8)
-        axis.annotate(city, (part.month.iloc[-1], part.aqi_mean.iloc[-1]), xytext=(8, 0),
-                      textcoords="offset points", va="center", fontsize=9, color=INK)
+        axis.plot(part.month, part.aqi_mean, color=color, linewidth=1.8, label=city)
     axis.set_ylim(0)
-    axis.margins(x=0.09)
+    axis.legend(ncols=3, loc="upper right", bbox_to_anchor=(1.01, 1.14), frameon=False, fontsize=9,
+                labelcolor=INK, handlelength=1, columnspacing=1.2)
     save(figure, "cities.png")
 
 
