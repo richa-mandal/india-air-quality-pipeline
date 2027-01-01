@@ -2,7 +2,7 @@
 
 **Live page: [richa-mandal.github.io/india-air-quality-pipeline](https://richa-mandal.github.io/india-air-quality-pipeline/)**, updated every evening
 
-A data pipeline for India's air-quality index (AQI). Every day it reads the official bulletin of the Central Pollution Control Board (CPCB) for about 290 cities, combines it with 23.8 million hourly station readings, rebuilds and tests the SQL tables, and publishes the page.
+A data pipeline for India's air-quality index (AQI). Every day it reads the official bulletin of the Central Pollution Control Board (CPCB) for about 280 cities, combines it with 23.8 million hourly station readings, rebuilds and tests the SQL tables, and publishes the page.
 
 **Python · SQL · dbt · DuckDB · GitHub Actions · Airflow · Docker**
 
@@ -35,9 +35,13 @@ A full rebuild takes about a minute on a 2-core machine. Results of the run on 1
 
 ## How it stays live
 
-[`live.yml`](.github/workflows/live.yml) runs on GitHub Actions four times a day, because the bulletin comes out after 4 pm but not always at the same time. A run that finds nothing new stops early. Otherwise it saves the new figures in [`bulletins/`](bulletins), rebuilds and tests everything, and publishes the page.
+[`live.yml`](.github/workflows/live.yml) runs on GitHub Actions four times a day, because the bulletin comes out after 4 pm but not always at the same time. A run that finds nothing new stops early. Otherwise it rebuilds and tests everything, publishes the page, and saves the new figures in [`bulletins/`](bulletins).
 
-If something breaks, for example because CPCB changes its website or a data test fails, the run stops, GitHub sends me an email, and the page keeps its last good values. The next run fetches every day that is still missing.
+If something breaks, the page keeps its last good values:
+
+- The figures are saved last. If a test or the upload fails, they still count as new, and the next run tries again.
+- A PDF that can't be read does not hold up the days after it. The pipeline asks for it again in every run.
+- When a run fails, or no bulletin has come for more than three days, GitHub sends me an email.
 
 ## Tables
 
@@ -57,7 +61,7 @@ If something breaks, for example because CPCB changes its website or a data test
 ## Design choices
 
 - **Keep the figures, not the PDFs.** Each bulletin becomes one small CSV file. A day that has a file is never downloaded again.
-- **Check the PDF before trusting it.** The reader refuses a bulletin if the date is wrong or a row number is missing. A data test then checks that every AQI value fits the category printed next to it. I compared the result with the tables of two other open projects, [AQI_bulletins](https://github.com/urbanemissions-info/AQI_bulletins) and [JanVayu](https://github.com/JanVayu/JanVayu), and the values are the same.
+- **Check the PDF before trusting it.** The reader refuses a bulletin if the date is wrong, a row number is missing or a number is impossible. A data test then checks that every AQI value fits the category printed next to it: a few misprints give a warning, more than ten stop the run. I compared the result with the tables of two other open projects, [AQI_bulletins](https://github.com/urbanemissions-info/AQI_bulletins) and [JanVayu](https://github.com/JanVayu/JanVayu), and the values are the same.
 - **Let the tests stop a run.** The very first live run failed, because a test found two values for the same city and day: since November 2026 the bulletin lists Kalyan twice, each row for a part of its stations. The staging model now combines such rows, weighted by their stations.
 - **Do nothing when nothing changed.** `extract` sends the station file's last fingerprint (ETag) to the server. If the file is the same, it is not downloaded.
 - **Fail early.** `load` compares the columns with what the pipeline expects. If the source renames a column, the run stops with a clear message instead of filling tables with gaps.

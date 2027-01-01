@@ -1,7 +1,10 @@
+# Exact versions, so that an update of one of them can't break the daily run.
+dbt-core==1.12.8
 dbt-duckdb==1.12.0
 duckdb==2.0.1
-matplotlib>=3.9
-pandas>=2.2
-pdfplumber>=0.11
-pyarrow>=17
-pytest>=8
+matplotlib==3.11.2
+numpy==2.5.3
+pandas==3.0.5
+pdfplumber==0.11.11
+pyarrow==27.0.0
+pytest==9.1.1
