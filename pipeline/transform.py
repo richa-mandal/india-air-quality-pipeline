@@ -11,7 +11,7 @@ from . import config
 def transform():
     """Run `dbt build`. A failed data test stops the pipeline with an error."""
     dbt = Path(sys.executable).parent / "dbt"
-    command = [str(dbt) if dbt.exists() else "dbt", "build", "--profiles-dir", "."]
+    command = [str(dbt) if dbt.exists() else "dbt", "build", "--full-refresh", "--profiles-dir", "."]
     env = {**os.environ, "AQ_WAREHOUSE": str(config.WAREHOUSE)}
     subprocess.run(command, cwd=config.DBT_DIR, env=env, check=True)
 
