@@ -1,8 +1,17 @@
 -- Is the air getting better, or did we just add stations in cleaner towns?
 -- Compares the average of all stations with the average of the same stations every year.
--- Only January to November is used, so that the unfinished last year is comparable.
+-- Only January to November is used, because the data of 2026 ends there. A new year
+-- joins the comparison when its November is complete.
 
-with station_year as (
+with newest_year as (
+
+    select max(year(reading_date)) as year
+    from {{ ref('fct_station_daily') }}
+    where month(reading_date) = 11 and day(reading_date) = 30
+
+),
+
+station_year as (
 
     select
         station_id,
@@ -10,7 +19,8 @@ with station_year as (
         avg(aqi_mean) as aqi,
         count(*) as valid_days
     from {{ ref('fct_station_daily') }}
-    where month(reading_date) <= 11 and year(reading_date) >= 2019
+    where month(reading_date) <= 11
+      and year(reading_date) between 2019 and (select year from newest_year)
     group by all
 
 ),
