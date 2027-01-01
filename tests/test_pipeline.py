@@ -55,9 +55,11 @@ def make_bulletins(source, error=0):
         records = []
         for city, aqi in zip(rows["City"], rows["16:00:00"]):
             aqi = int(aqi) + error
-            category = next(name for highest, name in CATEGORIES.items() if aqi <= highest)
-            records.append({"date": day.date(), "city": city, "aqi": aqi, "category": category,
-                            "pollutants": "PM10", "stations_reporting": 1, "stations_total": 1})
+            # CPCB lists some cities twice, each row for a part of the stations. Here it is Delhi.
+            for part in [aqi - 3, aqi + 3] if city == "Delhi" else [aqi]:
+                category = next(name for highest, name in CATEGORIES.items() if part <= highest)
+                records.append({"date": day.date(), "city": city, "aqi": part, "category": category,
+                                "pollutants": "PM10", "stations_reporting": 1, "stations_total": 1})
         save(records, day.date())
 
 
