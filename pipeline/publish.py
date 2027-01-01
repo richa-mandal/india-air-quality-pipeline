@@ -32,6 +32,8 @@ def next_month(day):
 
 def without_gaps(readings, step):
     """One value for every day (or month) from the first to the last, None where there is none."""
+    if not readings:                                     # a new city has no finished month yet
+        return {"start": None, "aqi": []}
     day, last, values = min(readings), max(readings), []
     start = day
     while day <= last:
@@ -84,8 +86,9 @@ def publish():
             [newest - timedelta(days=365), newest],
         ).fetchall():
             daily[city][day] = aqi
+        running_month = next_day(newest).replace(day=1)  # its average would jump around, so it has to wait
         for city, month, aqi in connection.execute(
-            "select city, month, round(aqi_mean)::integer from mart_city_month"
+            "select city, month, round(aqi_mean)::integer from mart_city_month where month < ?", [running_month]
         ).fetchall():
             monthly[city][month] = aqi
 

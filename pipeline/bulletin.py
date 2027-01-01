@@ -1,9 +1,9 @@
 """Step 1b: get CPCB's official daily bulletin and keep its figures.
 
-Every day after 4 pm CPCB publishes a PDF with the AQI of about 290 cities.
+Every day after 4 pm CPCB publishes a PDF with the AQI of about 280 cities.
 This step reads the table in the PDF and saves the figures (not the PDF) as
 bulletins/<year>/<day>.csv. It only asks for days that have no file yet, so if
-a run is missed, the next one fills the gap.
+a run is missed or a file is broken, the next run tries those days again.
 """
 
 import base64
@@ -16,6 +16,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta
+from http.client import HTTPException
 from zoneinfo import ZoneInfo
 
 import pdfplumber
@@ -49,20 +50,16 @@ def download(day, tries=3, wait=10):
     for attempt in range(1, tries + 1):
         try:
             with urllib.request.urlopen(url, timeout=60) as response:
-                content = response.read()
-            break
+                return response.read()
         except urllib.error.HTTPError as error:
             if error.code in (403, 404):                 # the website's answer for "no such file"
                 return None
             if attempt == tries:
-                raise
-        except (urllib.error.URLError, TimeoutError):
+                raise BulletinError(f"{day}: the website answered with an error ({error})")
+        except (OSError, HTTPException):                 # no answer, or the connection broke
             if attempt == tries:
                 raise
         time.sleep(wait * attempt)
-    if not content.startswith(b"%PDF"):
-        raise BulletinError(f"{day}: the website sent something that is not a PDF")
-    return content
 
 
 def read_pollutants(cell):
@@ -83,6 +80,8 @@ def parse_rows(rows, day):
         if int(serial) != number:
             raise BulletinError(f"{day}: expected row {number} but found row {serial}")
         reporting, total = stations.split("/")
+        if not 0 <= int(aqi) <= 500 or int(reporting) < 1:
+            raise BulletinError(f"{day}: impossible numbers for {city}: AQI {aqi}, stations {stations}")
         records.append({
             "date": day,
             "city": " ".join(city.split()).title(),      # CPCB writes "greater noida" on some days
@@ -99,6 +98,8 @@ def parse_rows(rows, day):
 
 def read_pdf(content, day):
     """Read the table that runs over all pages of the PDF."""
+    if not content.startswith(b"%PDF"):
+        raise BulletinError(f"{day}: the website sent something that is not a PDF")
     with pdfplumber.open(io.BytesIO(content)) as pdf:
         if f"{day:%b %d, %Y}" not in pdf.pages[0].extract_text():
             raise BulletinError(f"{day}: the PDF is for another day")
@@ -121,10 +122,16 @@ def bulletin(today=None, pause=0.5):
     today = today or datetime.now(ZoneInfo("Asia/Kolkata")).date()      # the date in India
     new = []
     for day in missing_days(today):
-        content = download(day)
-        if content:
-            save(read_pdf(content, day), day)
-            new.append(day)
+        try:
+            content = download(day)
+            if content:
+                save(read_pdf(content, day), day)
+                new.append(day)
+        except (OSError, HTTPException) as error:        # the website is down: don't ask for more days
+            print(f"bulletin: no answer from the website ({error!r})")
+            break
+        except Exception as error:                       # a bad file must not hold up the days after it
+            print(f"bulletin: can't use the file of {day} ({error!r})")
         time.sleep(pause)                                # be polite to the website
     print(f"bulletin: {len(new)} new" + (f", the latest for {new[-1]}" if new else ""))
     return len(new)
