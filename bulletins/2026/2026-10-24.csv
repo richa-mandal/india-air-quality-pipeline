@@ -1,0 +1,269 @@
+date,city,aqi,category,pollutants,stations_reporting,stations_total
+2026-10-24,Agartala,154,Moderate,PM10,1,2
+2026-10-24,Agra,90,Satisfactory,PM10,6,6
+2026-10-24,Ahmedabad,165,Moderate,PM10 PM2.5,8,9
+2026-10-24,Ahmednagar,130,Moderate,PM10,1,1
+2026-10-24,Aizawl,29,Good,PM10,1,1
+2026-10-24,Ajmer,95,Satisfactory,PM10,1,1
+2026-10-24,Akola,74,Satisfactory,PM10,1,1
+2026-10-24,Alwar,88,Satisfactory,PM10 O3,2,2
+2026-10-24,Amaravati,61,Satisfactory,PM10,1,1
+2026-10-24,Ambala,158,Moderate,PM10,1,1
+2026-10-24,Ambernath,181,Moderate,PM10,1,1
+2026-10-24,Amravati,87,Satisfactory,PM10 O3,2,2
+2026-10-24,Amritsar,102,Moderate,PM10,1,1
+2026-10-24,Anantapur,66,Satisfactory,PM10,1,1
+2026-10-24,Angul,114,Moderate,O3,1,1
+2026-10-24,Ankleshwar,155,Moderate,PM2.5,1,1
+2026-10-24,Araria,152,Moderate,PM2.5,1,1
+2026-10-24,Arrah,52,Satisfactory,CO,1,1
+2026-10-24,Asansol,93,Satisfactory,PM2.5 PM10,4,4
+2026-10-24,Aurangabad (Bihar),76,Satisfactory,PM10,1,1
+2026-10-24,Aurangabad (Maharashtra),132,Moderate,PM2.5 O3,3,3
+2026-10-24,Baddi,117,Moderate,O3,1,1
+2026-10-24,Badlapur,93,Satisfactory,PM10,1,1
+2026-10-24,Bagalkot,51,Satisfactory,PM10,1,1
+2026-10-24,Baghpat,278,Poor,PM2.5,1,1
+2026-10-24,Bahadurgarh,177,Moderate,PM2.5,1,1
+2026-10-24,Balasore,142,Moderate,O3,1,1
+2026-10-24,Ballabgarh,232,Poor,PM2.5,1,1
+2026-10-24,Banswara,75,Satisfactory,O3,1,1
+2026-10-24,Baran,122,Moderate,PM10,1,1
+2026-10-24,Baraut,324,Very Poor,PM2.5,1,1
+2026-10-24,Barbil,95,Satisfactory,O3,1,1
+2026-10-24,Bareilly,134,Moderate,PM2.5,2,2
+2026-10-24,Baripada,80,Satisfactory,PM10,1,1
+2026-10-24,Barmer,101,Moderate,PM10,1,1
+2026-10-24,Barrackpore,100,Satisfactory,PM2.5,1,1
+2026-10-24,Bathinda,135,Moderate,PM2.5,1,1
+2026-10-24,Beed,91,Satisfactory,PM10,1,1
+2026-10-24,Begusarai,66,Satisfactory,PM10,1,1
+2026-10-24,Belapur,137,Moderate,PM10,1,1
+2026-10-24,Belgaum,65,Satisfactory,PM10,1,1
+2026-10-24,Bengaluru,52,Satisfactory,PM10 O3,7,14
+2026-10-24,Bhagalpur,68,Satisfactory,PM10 PM2.5,2,2
+2026-10-24,Bharatpur,82,Satisfactory,PM10,1,1
+2026-10-24,Bhavnagar,188,Moderate,PM2.5,1,1
+2026-10-24,Bhilai,50,Good,O3,2,3
+2026-10-24,Bhilwara,114,Moderate,PM10,1,1
+2026-10-24,Bhiwadi,144,Moderate,PM10,2,2
+2026-10-24,Bhiwandi,126,Moderate,PM10,1,1
+2026-10-24,Bhiwani,101,Moderate,PM10,1,1
+2026-10-24,Bhopal,112,Moderate,PM10,2,3
+2026-10-24,Bhubaneswar,111,Moderate,O3,2,2
+2026-10-24,Bikaner,201,Poor,PM10,1,1
+2026-10-24,Bilaspur,71,Satisfactory,PM10,1,1
+2026-10-24,Bileipada,125,Moderate,PM10,1,1
+2026-10-24,Boisar,91,Satisfactory,PM10,1,1
+2026-10-24,Brajrajnagar,77,Satisfactory,PM10,1,1
+2026-10-24,Bulandshahr,173,Moderate,PM10,1,1
+2026-10-24,Bundi,174,Moderate,PM10,1,1
+2026-10-24,Buxar,32,Good,SO2,1,1
+2026-10-24,Byasanagar,106,Moderate,O3,1,1
+2026-10-24,Byrnihat (Assam),104,Moderate,PM2.5,1,1
+2026-10-24,Byrnihat (Meghalaya),176,Moderate,PM10,1,1
+2026-10-24,Chamarajanagar,45,Good,PM10,1,1
+2026-10-24,Chandigarh,63,Satisfactory,PM10,1,3
+2026-10-24,Chandrapur,97,Satisfactory,PM2.5,1,2
+2026-10-24,Charkhi Dadri,92,Satisfactory,PM10,1,1
+2026-10-24,Chennai,61,Satisfactory,O3 PM10,7,9
+2026-10-24,Chhal,78,Satisfactory,PM10,1,1
+2026-10-24,Chhapra,101,Moderate,PM10,1,1
+2026-10-24,Chikkaballapur,19,Good,O3,1,1
+2026-10-24,Chittoor,63,Satisfactory,PM2.5,1,1
+2026-10-24,Chittorgarh,157,Moderate,PM10,1,1
+2026-10-24,Churu,117,Moderate,O3,1,1
+2026-10-24,Cuddalore,19,Good,SO2,1,2
+2026-10-24,Cuttack,80,Satisfactory,O3,1,1
+2026-10-24,Darbhanga,61,Satisfactory,O3,1,1
+2026-10-24,Dausa,95,Satisfactory,PM10,1,1
+2026-10-24,Dehradun,71,Satisfactory,PM10,1,1
+2026-10-24,Delhi,191,Moderate,PM2.5 PM10,57,59
+2026-10-24,Dewas,112,Moderate,NO2,1,1
+2026-10-24,Dharuhera,144,Moderate,PM2.5,1,1
+2026-10-24,Dharwad,59,Satisfactory,PM10,1,1
+2026-10-24,Dholpur,92,Satisfactory,PM10,1,1
+2026-10-24,Dhule,103,Moderate,PM10,1,1
+2026-10-24,Dombivli,117,Moderate,PM2.5,1,1
+2026-10-24,Dungarpur,77,Satisfactory,PM10,1,1
+2026-10-24,Durgapur,75,Satisfactory,PM10,3,3
+2026-10-24,Eloor,61,Satisfactory,PM10,1,1
+2026-10-24,Eluru,48,Good,PM2.5,1,1
+2026-10-24,Faridabad,126,Moderate,PM10,3,4
+2026-10-24,Fatehabad,99,Satisfactory,PM10,1,1
+2026-10-24,Fatehpur Sikri,134,Moderate,PM10,1,1
+2026-10-24,Firozabad,73,Satisfactory,PM10 CO,2,2
+2026-10-24,Gajraula,309,Very Poor,PM2.5,1,1
+2026-10-24,Gandhinagar,131,Moderate,PM10 PM2.5,3,3
+2026-10-24,Gangtok,24,Good,PM2.5,1,1
+2026-10-24,Gaya,111,Moderate,PM10,2,3
+2026-10-24,Ghaziabad,217,Poor,PM2.5 PM10,7,7
+2026-10-24,Gorakhpur,205,Poor,PM2.5,1,1
+2026-10-24,Greater Noida,169,Moderate,PM10,2,2
+2026-10-24,Gummidipoondi,116,Moderate,PM10,1,1
+2026-10-24,Guntur,59,Satisfactory,PM10,1,1
+2026-10-24,Gurugram,174,Moderate,PM2.5 PM10,4,4
+2026-10-24,Guwahati,84,Satisfactory,PM2.5 CO SO2,4,4
+2026-10-24,Gwalior,163,Moderate,PM10 PM2.5,3,4
+2026-10-24,Hajipur,110,Moderate,PM2.5,1,1
+2026-10-24,Haldia,104,Moderate,PM10,1,1
+2026-10-24,Hanumangarh,154,Moderate,PM2.5,1,1
+2026-10-24,Haveri,43,Good,PM10,1,1
+2026-10-24,Hingoli,180,Moderate,PM2.5,1,1
+2026-10-24,Howrah,132,Moderate,PM2.5,5,5
+2026-10-24,Hubballi,46,Good,PM10,1,2
+2026-10-24,Hyderabad,80,Satisfactory,PM2.5 PM10,13,14
+2026-10-24,Indore,90,Satisfactory,PM10 PM2.5,3,6
+2026-10-24,Jabalpur,110,Moderate,PM10 PM2.5,4,4
+2026-10-24,Jaipur,99,Satisfactory,O3 PM10,6,6
+2026-10-24,Jaisalmer,143,Moderate,PM10,1,1
+2026-10-24,Jalandhar,112,Moderate,PM2.5,1,1
+2026-10-24,Jalgaon,101,Moderate,PM10,1,1
+2026-10-24,Jalna,182,Moderate,PM2.5,1,1
+2026-10-24,Jalore,119,Moderate,PM10,1,1
+2026-10-24,Jhalawar,89,Satisfactory,O3,1,1
+2026-10-24,Jhansi,88,Satisfactory,PM10,1,1
+2026-10-24,Jhunjhunu,105,Moderate,PM10,1,1
+2026-10-24,Jind,148,Moderate,PM2.5,1,1
+2026-10-24,Jodhpur,152,Moderate,PM10,5,5
+2026-10-24,Jorapokhar,100,Satisfactory,PM10,1,1
+2026-10-24,Kadapa,63,Satisfactory,PM2.5,1,1
+2026-10-24,Kakinada,100,Satisfactory,CO,1,1
+2026-10-24,Kalaburagi,39,Good,PM10,1,2
+2026-10-24,Kalyan,108,Moderate,PM10,2,2
+2026-10-24,Kannur,67,Satisfactory,PM10,1,1
+2026-10-24,Kanpur,175,Moderate,PM2.5,3,4
+2026-10-24,Karauli,90,Satisfactory,PM10,1,1
+2026-10-24,Karnal,185,Moderate,PM2.5,1,1
+2026-10-24,Karwar,20,Good,PM10,1,1
+2026-10-24,Katihar,81,Satisfactory,CO,1,1
+2026-10-24,Katni,153,Moderate,PM10,1,1
+2026-10-24,Keonjhar,41,Good,PM10,1,1
+2026-10-24,Khairthal,121,Moderate,CO,1,1
+2026-10-24,Khanna,76,Satisfactory,PM10,1,1
+2026-10-24,Khora,175,Moderate,PM2.5,1,1
+2026-10-24,Khurja,130,Moderate,PM10,1,1
+2026-10-24,Kishanganj,40,Good,CO,1,1
+2026-10-24,Kohima,67,Satisfactory,SO2,1,1
+2026-10-24,Kolhapur,48,Good,PM10,1,2
+2026-10-24,Kolkata,105,Moderate,PM2.5 PM10,7,7
+2026-10-24,Koppal,42,Good,CO,1,1
+2026-10-24,Korba,72,Satisfactory,PM10 PM2.5,2,2
+2026-10-24,Kota,124,Moderate,O3 PM2.5,2,3
+2026-10-24,Kurnool,62,Satisfactory,PM2.5,1,1
+2026-10-24,Kurukshetra,230,Poor,PM2.5,1,1
+2026-10-24,Latur,81,Satisfactory,PM10,1,1
+2026-10-24,Leh,102,Moderate,O3,1,1
+2026-10-24,Lucknow,144,Moderate,PM2.5,6,6
+2026-10-24,Ludhiana,169,Moderate,PM2.5,1,1
+2026-10-24,Madhubani,57,Satisfactory,PM10,1,1
+2026-10-24,Madikeri,12,Good,CO,1,1
+2026-10-24,Mahad,124,Moderate,PM2.5,1,1
+2026-10-24,Maihar,61,Satisfactory,PM10,1,1
+2026-10-24,Malegaon,137,Moderate,PM10,1,1
+2026-10-24,Mandideep,207,Poor,PM10,1,1
+2026-10-24,Mandi Gobindgarh,122,Moderate,PM10,1,1
+2026-10-24,Mandikhera,138,Moderate,PM2.5,1,1
+2026-10-24,Manesar,172,Moderate,PM2.5,1,1
+2026-10-24,Mangalore,49,Good,PM10,1,1
+2026-10-24,Manguraha,76,Satisfactory,PM10,1,1
+2026-10-24,Mathura,118,Moderate,PM10,1,1
+2026-10-24,Meerut,321,Very Poor,PM2.5,3,4
+2026-10-24,Mehsana,238,Poor,PM2.5,1,1
+2026-10-24,Milupara,67,Satisfactory,PM10,1,1
+2026-10-24,Mira-Bhayandar,99,Satisfactory,PM10,1,1
+2026-10-24,Modinagar,229,Poor,PM2.5,1,1
+2026-10-24,Moradabad,137,Moderate,PM2.5 PM10,6,6
+2026-10-24,Motihari,98,Satisfactory,PM2.5,1,1
+2026-10-24,Mumbai,120,Moderate,PM2.5 PM10,24,26
+2026-10-24,Munger,91,Satisfactory,CO,1,1
+2026-10-24,Muzaffarnagar,246,Poor,PM2.5,1,1
+2026-10-24,Muzaffarpur,71,Satisfactory,PM2.5 PM10,3,3
+2026-10-24,Nagaon,54,Satisfactory,PM2.5,1,1
+2026-10-24,Nagaur,158,Moderate,PM10,1,1
+2026-10-24,Nagpur,121,Moderate,PM2.5 PM10,4,4
+2026-10-24,Naharlagun,55,Satisfactory,PM10,1,1
+2026-10-24,Nalbari,72,Satisfactory,PM2.5,1,1
+2026-10-24,Nanded,87,Satisfactory,PM10,1,1
+2026-10-24,Narnaul,123,Moderate,PM10,1,1
+2026-10-24,Nashik,111,Moderate,PM2.5 PM10,4,4
+2026-10-24,Navi Mumbai,117,Moderate,PM2.5 PM10,6,8
+2026-10-24,Nayagarh,61,Satisfactory,PM10,1,1
+2026-10-24,Nellore,85,Satisfactory,PM10,1,1
+2026-10-24,Noida,191,Moderate,PM2.5 PM10,4,4
+2026-10-24,Pali,158,Moderate,PM10,1,1
+2026-10-24,Palwal,82,Satisfactory,PM10,1,1
+2026-10-24,Panchkula,45,Good,O3,1,1
+2026-10-24,Panipat,96,Satisfactory,PM10,1,1
+2026-10-24,Paradeep,198,Moderate,PM10,1,1
+2026-10-24,Parbhani,97,Satisfactory,PM10,1,1
+2026-10-24,Patiala,132,Moderate,PM2.5,1,1
+2026-10-24,Patna,93,Satisfactory,PM2.5 PM10,5,6
+2026-10-24,Pimpri-Chinchwad,139,Moderate,PM10 PM2.5,7,8
+2026-10-24,Pithampur,159,Moderate,PM2.5,1,1
+2026-10-24,Pratapgarh,124,Moderate,PM10,1,1
+2026-10-24,Prayagraj,97,Satisfactory,PM10,3,3
+2026-10-24,Puducherry,45,Good,O3,1,1
+2026-10-24,Pune,120,Moderate,PM2.5 PM10,6,9
+2026-10-24,Purnia,116,Moderate,PM2.5,1,1
+2026-10-24,Raebareli,71,Satisfactory,PM10,1,2
+2026-10-24,Raichur,102,Moderate,PM10,1,1
+2026-10-24,Raipur,74,Satisfactory,PM10,4,4
+2026-10-24,Rairangpur,88,Satisfactory,PM10,1,1
+2026-10-24,Rajamahendravaram,84,Satisfactory,PM10,1,1
+2026-10-24,Rajgir,45,Good,PM2.5,1,1
+2026-10-24,Rajkot,109,Moderate,PM10,1,1
+2026-10-24,Rajsamand,74,Satisfactory,PM10,1,1
+2026-10-24,Ramanagara,34,Good,CO,1,1
+2026-10-24,Ratlam,102,Moderate,NO2,1,1
+2026-10-24,Rishikesh,59,Satisfactory,PM10,1,1
+2026-10-24,Rohtak,122,Moderate,PM2.5,1,1
+2026-10-24,Rourkela,70,Satisfactory,PM10 CO PM2.5,3,3
+2026-10-24,Rupnagar,55,Satisfactory,CO,1,1
+2026-10-24,Sagar,99,Satisfactory,PM2.5,1,2
+2026-10-24,Saharsa,54,Satisfactory,PM2.5,1,1
+2026-10-24,Sangli,84,Satisfactory,PM2.5,1,1
+2026-10-24,Sasaram,156,Moderate,PM10,1,1
+2026-10-24,Satara,152,Moderate,PM10,1,1
+2026-10-24,Satna,71,Satisfactory,PM10,1,1
+2026-10-24,Sawai Madhopur,157,Moderate,PM10,1,1
+2026-10-24,Shamli,103,Moderate,PM2.5,1,1
+2026-10-24,Shillong,36,Good,CO O3,2,2
+2026-10-24,Shivamogga,50,Good,PM10,1,1
+2026-10-24,Sikar,86,Satisfactory,PM10,1,1
+2026-10-24,Silchar,57,Satisfactory,PM10,1,1
+2026-10-24,Siliguri,64,Satisfactory,PM10,1,1
+2026-10-24,Sirohi,97,Satisfactory,PM10,1,1
+2026-10-24,Sirsa,153,Moderate,PM10,1,1
+2026-10-24,Sitamarhi,62,Satisfactory,CO,1,1
+2026-10-24,Sivasagar,76,Satisfactory,O3,1,1
+2026-10-24,Siwan,98,Satisfactory,PM10,1,1
+2026-10-24,Solapur,79,Satisfactory,PM10,2,3
+2026-10-24,Sonipat,269,Poor,PM2.5,1,1
+2026-10-24,Sri Ganganagar,182,Moderate,PM2.5,1,1
+2026-10-24,Srikakulam,161,Moderate,PM10,1,1
+2026-10-24,Srinagar,24,Good,PM10,1,2
+2026-10-24,Suakati,82,Satisfactory,PM10,1,1
+2026-10-24,Surat,126,Moderate,PM10 PM2.5,2,2
+2026-10-24,Talcher,193,Moderate,PM2.5,1,1
+2026-10-24,Tensa,78,Satisfactory,PM10,1,1
+2026-10-24,Thane,104,Moderate,PM10,2,2
+2026-10-24,Thiruvananthapuram,29,Good,PM2.5 O3,2,2
+2026-10-24,Thoothukudi,66,Satisfactory,PM10,1,1
+2026-10-24,Tirumala,92,Satisfactory,NO2,1,1
+2026-10-24,Tirupati,83,Satisfactory,PM10,1,1
+2026-10-24,Tonk,141,Moderate,PM10,1,1
+2026-10-24,Tumidih,73,Satisfactory,PM10,1,1
+2026-10-24,Udaipur,118,Moderate,PM10,1,1
+2026-10-24,Ujjain,138,Moderate,PM2.5,1,2
+2026-10-24,Ulhasnagar,142,Moderate,PM2.5 O3,2,2
+2026-10-24,Vadodara,115,Moderate,PM10,1,1
+2026-10-24,Varanasi,131,Moderate,PM10 PM2.5,4,4
+2026-10-24,Vatva,174,Moderate,PM10,1,1
+2026-10-24,Vijayapura,43,Good,PM10,1,1
+2026-10-24,Vijayawada,64,Satisfactory,PM2.5 PM10,3,4
+2026-10-24,Virar,94,Satisfactory,PM10,1,1
+2026-10-24,Visakhapatnam,177,Moderate,PM2.5,1,1
+2026-10-24,Vrindavan,111,Moderate,PM10 PM2.5,2,2
+2026-10-24,Yadgir,47,Good,PM10,1,1
+2026-10-24,Yamuna Nagar,151,Moderate,PM2.5,1,1
