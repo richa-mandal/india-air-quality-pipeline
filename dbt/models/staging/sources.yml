@@ -2,9 +2,11 @@ version: 2
 
 sources:
   - name: raw
-    description: The CPCB file exactly as downloaded.
+    description: The data exactly as downloaded.
     tables:
       - name: aqi_wide
-        description: One row per station and day, one column per hour.
+        description: The station file. One row per station and day, one column per hour.
+      - name: city_bulletin
+        description: CPCB's daily bulletin. One row per city and day.
       - name: load_log
         description: One line for every load.
