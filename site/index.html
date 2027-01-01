@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>India’s air at 4 pm</title>
+  <meta name="description" content="The official air quality index of about 290 Indian cities, updated every evening.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='5' cy='5' r='3.5' fill='%231f9d55'/%3E%3Ccircle cx='11.5' cy='8' r='3.5' fill='%23f0b90b'/%3E%3Ccircle cx='6.5' cy='12' r='3' fill='%23d63230'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,400..700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="today">
+  <div class="today-text">
+    <h1>India’s air at 4&nbsp;pm</h1>
+    <p class="lead" id="lead">Loading the latest bulletin.</p>
+    <p class="how"><a href="#how">How it works</a></p>
+
+    <label class="picker" for="city">City</label>
+    <select id="city" disabled></select>
+
+    <div class="reading" id="reading" aria-live="polite"></div>
+
+    <table class="scale" id="scale">
+      <caption>Cities in each category</caption>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <figure class="map">
+    <div id="map"></div>
+    <figcaption>Each dot is a city. Select one to see its history.</figcaption>
+  </figure>
+</header>
+
+<main>
+  <section>
+    <h2><span class="city-name">City</span>, day by day</h2>
+    <div class="chart" id="daily"></div>
+    <h2><span class="city-name">City</span>, month by month</h2>
+    <div class="chart" id="monthly"></div>
+    <p class="note">Monthly averages of the 4&nbsp;pm index. Before 2026 they are worked out from station readings, the way CPCB does it.</p>
+  </section>
+
+  <section>
+    <h2>Highest and lowest</h2>
+    <div class="ranks">
+      <table id="highest"><caption>Most polluted</caption><tbody></tbody></table>
+      <table id="lowest"><caption>Cleanest</caption><tbody></tbody></table>
+    </div>
+    <details>
+      <summary>All cities in a table</summary>
+      <div class="scroll">
+        <table id="all">
+          <thead><tr><th>City</th><th>State</th><th class="number">AQI</th><th>Category</th><th>Main pollutant</th><th class="number">Stations reporting</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </details>
+  </section>
+
+  <section class="beside">
+    <div>
+      <h2>Is India’s air getting better?</h2>
+      <p id="trend-text"></p>
+    </div>
+    <div class="chart" id="trend"></div>
+  </section>
+
+  <section class="beside" id="how">
+    <div>
+      <h2>How this page updates itself</h2>
+      <p id="last-run"></p>
+      <p><a href="https://github.com/richa-mandal/india-air-quality-pipeline">Code on GitHub</a><br>
+         <a href="https://github.com/richa-mandal/india-air-quality-pipeline/actions/workflows/live.yml">Every run so far</a></p>
+    </div>
+    <ol class="steps" id="steps">
+      <li>After 4&nbsp;pm, the Central Pollution Control Board (CPCB) publishes the day’s index for every city as a PDF.</li>
+      <li>A scheduled job reads the table in the PDF and checks that no city is missing.</li>
+      <li id="step-tables"></li>
+      <li id="step-tests"></li>
+      <li id="step-check"></li>
+    </ol>
+  </section>
+</main>
+
+<footer>
+  <p>Data: daily bulletins by <a href="https://cpcb.gov.in/daily-aqi">CPCB</a>; station history collected by
+     <a href="https://github.com/Vonter/india-cpcb-aqi">Vonter/india-cpcb-aqi</a> (ODbL).
+     Built by <a href="https://github.com/richa-mandal">Richa Mandal</a>.</p>
+</footer>
+
+<div id="tip" role="status" hidden></div>
+<script src="page.js"></script>
+</body>
+</html>
